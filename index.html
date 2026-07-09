@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="St. Mother Teresa Dental And Cosmetic Clinic - Precision Care, Perfect Smile. Providing advanced dental and cosmetic treatments with a legacy of trust since 2010." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>St. Mother Teresa Dental And Cosmetic Clinic</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- A little help for the Netlify post-processing bots -->
+    <form name="appointment" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="phone" />
+      <input type="date" name="date" />
+      <input type="time" name="time" />
+      <input type="text" name="service" />
+      <textarea name="message"></textarea>
+    </form>
+    
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      window.addEventListener('load', () => {
+        AOS.init({
+          duration: 800,
+          easing: 'ease-in-out',
+          once: true,
+          offset: 50
+        });
+      });
+    </script>
+  </body>
+</html>
